@@ -1,0 +1,1 @@
+This mod adds two more Koreas on top of the vanilla one, as well as two extra Sri Padas and Mount Fujis. But why? Well, me and some friends wanted to play a mirror match, so we needed two more Koreas and extra wonders to make identical continents. The extra wonders do not spawn naturally, so you can use this for normal matches as well.
