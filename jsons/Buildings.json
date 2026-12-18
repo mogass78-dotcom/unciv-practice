@@ -1,8 +1,8 @@
 [
 	{
-		"name": "Floating Gardens 0",
+		"name": "Monegi Farm",
 		"replaces": "Water Mill",
-		"uniqueTo": "Korea 0",
+		"uniqueTo": "Korea0",
 		"food": 2,
 		"production": 1,
 		"uniques": ["[+2 Food] from [Lakes] tiles [in this city]", "Must be next to [Fresh water]"],
