@@ -1,5 +1,17 @@
 [
 	{
+		"name": "Floating Gardens",
+		"replaces": "Water Mill 2",
+		"uniqueTo": "Korea 2",
+		"food": 2,
+		"production": 1,
+		"uniques": ["[+2 Food] from [Lakes] tiles [in this city]", "Must be next to [Fresh water]"],
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"percentStatBonus": {"food": 15},
+		"requiredTech": "The Wheel"
+	},
+	{
 		"name": "Hwach'a 3",
 		"unitType": "Siege",
 		"replaces": "Trebuchet",
