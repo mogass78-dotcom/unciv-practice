@@ -2,7 +2,7 @@
 	{
 		"name": "Floating Gardens2",
 		"replaces": "Water Mill",
-		"uniqueTo": "Korea 2",
+		"uniqueTo": "Korea 0",
 		"food": 2,
 		"production": 1,
 		"uniques": ["[+2 Food] from [Lakes] tiles [in this city]", "Must be next to [Fresh water]"],
