@@ -1,7 +1,7 @@
 [
   {
-		"name": "Korea 0",
-		"leaderName": "Sejong 0",
+		"name": "Korea0",
+		"leaderName": "Sejong0",
 		"adjective": ["Korean"],
 		"startBias": ["Coast"],
 		"preferredVictoryType": "Scientific",
