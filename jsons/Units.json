@@ -8,7 +8,7 @@
 		"strength": 7,
 		"rangedStrength": 10,
 		"cost": 56,
-		"requiredTech": "The Wheel",
+		"requiredTech": "Calendar",
 		"upgradesTo": "Trebuchet",
 		"obsoleteTech": "Physics",
 		"uniques": ["No defensive terrain bonus"],
