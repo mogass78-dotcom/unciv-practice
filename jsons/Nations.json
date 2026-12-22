@@ -22,7 +22,7 @@
 		"innerColor": [213,249,255],
 		"favoredReligion": "Confucianism",
 		"uniqueName": "Scholars of the Jade Hall",
-        "uniques": ["[+2 Food] from every specialist [in all cities]", "[+2 Food] from every [Great Improvement]", "[+2 Gold] from every [Citadel]", "[+2 Faith] from every [Citadel]", "[+2 Production] from every [Citadel]", "[+2 Culture] from every [Citadel]", "[+2 Science] from every [Citadel]","Receive a tech boost when scientific buildings/wonders are built in capital", "Free [Great General] appears <upon discovering [Calendar] technology>", "[Great General] is earned [50]% faster"],
+        "uniques": ["[+2 Gold] from every [Citadel]", "[+2 Food] from every [Citadel]", "[+2 Faith] from every [Citadel]", "[+2 Production] from every [Citadel]", "[+2 Culture] from every [Citadel]", "[+2 Science] from every [Citadel]", "Free [Great General] appears <upon discovering [The Wheel] technology>", "[Great General] is earned [50]% faster"],
 		"cities": ["Seoul","Busan","Jeonju","Daegu","Pyongyang","Kaesong","Suwon","Gwangju","Gangneung","Hamhung","Wonju","Ulsan",
 			"Changwon","Andong","Gongju","Haeju","Cheongju","Mokpo","Dongducheon","Geoje","Suncheon","Jinju","Sangju",
 			"Rason","Gyeongju","Chungju","Sacheon","Gimje","Anju"],
