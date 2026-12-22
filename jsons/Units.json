@@ -1,18 +1,18 @@
 [
 	{
-		"name": "GungDo",
+		"name": "Fire Arrow",
 		"unitType": "Archery",
 		"uniqueTo": "Korea0",
-		"replaces": "Chariot Archer",
-		"movement": 4,
-		"strength": 7,
-		"rangedStrength": 10,
-		"cost": 56,
-		"requiredTech": "Calendar",
-		"upgradesTo": "Trebuchet",
-		"obsoleteTech": "Physics",
-		"uniques": ["No defensive terrain bonus"],
-		"promotions": ["Great Generals I", "Quick Study", "Scouting III", "[GungDo] ability"],
-		"attackSound": "arrow"
+		"replaces": "Trebuchet",
+		"movement": 2,
+		"strength": 11,
+		"rangedStrength": 18,
+		"cost": 120,
+		"requiredTech": "Physics",
+		"upgradesTo": "Cannon",
+		"obsoleteTech": "Chemistry",
+		"uniques": ["No defensive terrain bonus", "Must set up to ranged attack"],
+		"promotions": ["Scouting III", "[GungDo] ability"],
+		"attackSound": "throw"
 	},
 ]
