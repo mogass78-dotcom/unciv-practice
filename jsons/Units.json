@@ -12,8 +12,7 @@
 		"upgradesTo": "Trebuchet",
 		"obsoleteTech": "Physics",
 		"uniques": ["No defensive terrain bonus"],
-		"promotions": ["Great Generals I", "Quick Study", "Scouting III"], ["[Chu-Ko-Nu] ability"],
+		"promotions": ["Great Generals I", "Quick Study", "Scouting III", "Chu-Ko-Nu"],
 		"attackSound": "arrow"
-		// GungDo should have no penalty attacking cities
 	},
 ]
