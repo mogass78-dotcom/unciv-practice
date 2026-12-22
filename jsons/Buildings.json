@@ -9,6 +9,6 @@
 		"hurryCostModifier": 25,
 		"maintenance": 1,
 		"percentStatBonus": {"food": 15},
-		"requiredTech": "Calendar"
+		"requiredTech": "The Wheel"
 	},
 ]
