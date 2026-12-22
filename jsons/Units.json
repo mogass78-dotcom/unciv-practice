@@ -2,20 +2,18 @@
 	{
 		"name": "GungDo",
 		"unitType": "Archery",
-		"replaces": "Knight",
 		"uniqueTo": "Korea0",
-		"range": 2,
-		"movement": 3,
-		"strength": 15,
-		"rangedStrength": 16,
-		"cost": 120,
-		"requiredTech": "Chivalry",
-		"requiredResource": "Horses",
-		"upgradesTo": "Artillery",
-		"obsoleteTech": "Dynamite",
-		"uniques": ["Can move after attacking","No defensive terrain bonus"],
-		"promotions": ["Great Generals I", "Quick Study"], ["[Chu-Ko-Nu] ability"],
+		"replaces": "Chariot Archer",
+		"movement": 4,
+		"strength": 7,
+		"rangedStrength": 10,
+		"cost": 56,
+		"requiredTech": "The Wheel",
+		"upgradesTo": "Trebuchet",
+		"obsoleteTech": "Physics",
+		"uniques": ["No defensive terrain bonus"],
+		"promotions": ["Great Generals I", "Quick Study", "Scouting III"], ["[Chu-Ko-Nu] ability"],
 		"attackSound": "arrow"
 		// GungDo should have no penalty attacking cities
-	}
+	},
 ]
