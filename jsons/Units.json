@@ -12,7 +12,7 @@
 		"upgradesTo": "Cannon",
 		"obsoleteTech": "Chemistry",
 		"uniques": ["No defensive terrain bonus", "Must set up to ranged attack"],
-		"promotions": ["Scouting III", "[GungDo] ability"],
+		"promotions": ["Scouting III", "[Fire Arrow] ability"],
 		"attackSound": "throw"
 	},
 ]
