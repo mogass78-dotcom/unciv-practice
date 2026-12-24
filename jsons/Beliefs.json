@@ -2,6 +2,6 @@
     {
         "name": "fanaticism",
         "type": "Follower",
-        "uniques": ["May buy [Mosque] buildings with [Faith] [in annexed cities]", "May buy [Pagoda] buildings with [Faith] [in annexed cities]"]
+        "uniques": ["May buy [Mosque] buildings with [Faith] [in cities following this religion]", "May buy [Pagoda] buildings with [Faith] [in annexed cities]"]
     }
 ]
