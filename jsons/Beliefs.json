@@ -7,7 +7,8 @@
     {
         "name": "Anacient Hard",
         "type": "Follower"
-        "uniques": ["May buy [Warrior] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"], ["May buy [Catapult] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
+        "uniques": ["May buy [Warrior] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
+        , ["May buy [Catapult] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
         "name": "Anacient Sharp",
@@ -20,5 +21,5 @@
         "type": "Follower"
         "uniques": ["May buy [Chariot Archer] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
         , ["May buy [Horseman] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
-    },
+    }
 ]
