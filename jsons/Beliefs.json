@@ -5,18 +5,18 @@
         "uniques": ["May buy [Mosque] buildings with [Faith] [in annexed cities]", "May buy [Pagoda] buildings with [Faith] [in annexed cities]"]
     },
     {
-        "name": "Anacient Hard",
+        "name": "Anacient Stone",
         "type": "Follower"
         "uniques": ["May buy [Warrior] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>", "May buy [Catapult] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
-        "name": "Anacient Sharp",
+        "name": "Anacient Fire",
         "type": "Follower"
-        "uniques": ["May buy [Archer] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>", "May buy [Spearman] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
+        "uniques": ["May buy [Chariot Archer] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>", "May buy [Spearman] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
-        "name": "Anacient Speed",
+        "name": "Anacient Wind",
         "type": "Follower"
-        "uniques": ["May buy [Chariot Archer] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>", "May buy [Horseman] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
+        "uniques": ["May buy [Archer] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>", "May buy [Horseman] units with [Faith] for [2] times their normal Production cost <in cities with at least [5] [Followers of this Religion]>"]
     },
 ]
