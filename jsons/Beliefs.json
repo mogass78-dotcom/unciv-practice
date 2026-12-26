@@ -5,4 +5,28 @@
         "uniques": ["May buy [Cathedral] buildings with [Faith] [[in puppet cities]]", "May buy [Mosque] buildings with [Faith] [in puppet cities]", "May buy [Pagoda] buildings with [Faith] [in puppet cities]"
         , "[Faith] cost of purchasing [Cathedral] buildings [+50]%", "[Faith] cost of purchasing [Mosque] buildings [+50]%", "[Faith] cost of purchasing [Pagoda] buildings [+50]%"]
     },
+    {
+        "name": "Holy Attack",
+        "type": "Follower",
+        "uniques": [
+        "May buy [Holy A1] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>",
+        "May buy [Holy A2] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>"
+        ]
+    },
+    {
+        "name": "Holy Defense",
+        "type": "Follower",
+        "uniques": [
+        "May buy [Holy D1] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>",
+        "May buy [Holy D2] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>"
+        ]
+    },
+        {
+        "name": "Holy Fast",
+        "type": "Follower",
+        "uniques": [
+        "May buy [Holy F1] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>",
+        "May buy [Holy F2] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>"
+        ]
+    },
 ]
