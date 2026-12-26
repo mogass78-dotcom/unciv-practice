@@ -1,21 +1,19 @@
 [
 	{
 		"name": "Fire Arrow",
-		"unitType": "Archery",
-		"replaces": "Knight",
+		"unitType": "Siege",
+		"replaces": "Trebuchet",
 		"uniqueTo": "Korea0",
 		"range": 2,
 		"movement": 2,
 		"strength": 11,
 		"rangedStrength": 18,
 		"cost": 120,
-		"requiredTech": "Chivalry",
-		"requiredResource": "Horses",
-		"upgradesTo": "Cannon",
+		"requiredTech": "Physics",
 		"obsoleteTech": "Chemistry",
+		"upgradesTo": "Cannon",
 		"uniques": ["Must set up to ranged attack" ,"No defensive terrain bonus"],
-		"promotions": ["[Fire Arrow] ability", "Quick Study"],
+		"promotions": ["[Fire Arrow] ability"],
 		"attackSound": "throw"
-		// Fire Arrow should have no penalty attacking cities
 	},
 ]
