@@ -16,4 +16,94 @@
 		"promotions": ["[Fire Arrow] ability"],
 		"attackSound": "throw"
 	},
+	{
+		"name": "Holy D2",
+  		"unitType": "Siege",
+  		"movement": 2,
+  		"strength": 5,
+  		"rangedStrength": 7,
+  		"range": 2,
+  		"cost": 40,
+  		"upgradesTo": "Catapult",
+  		"uniques": [
+	    "Unbuildable",
+	    "Never appears as a Barbarian unit"
+		],
+  		"attackSound": "throw"
+	},
+	
+	{
+		"name": "Holy A2",
+  		"unitType": "Archer",
+  		"movement": 2,
+  		"strength": 5,
+  		"rangedStrength": 7,
+  		"range": 2,
+  		"cost": 40,
+  		"upgradesTo": "Chariot Archer",
+  		"uniques": [
+	    "Unbuildable",
+	    "Never appears as a Barbarian unit"
+		],
+  		"attackSound": "arrow"
+	},
+	
+	{
+		"name": "Holy F2",
+  		"unitType": "Archery",
+  		"movement": 2,
+  		"strength": 5,
+  		"rangedStrength": 7,
+  		"range": 2,
+  		"cost": 40,
+  		"upgradesTo": "Composite Bowman",
+  		"uniques": [
+	    "Unbuildable",
+	    "Never appears as a Barbarian unit"
+		],
+  		"attackSound": "arrow"
+	},
+	
+	{
+		"name": "Holy D1",
+  		"unitType": "Sword",
+  		"movement": 2,
+  		"strength": 8,
+  		"cost": 40,
+  		"upgradesTo": "Swordsman",
+  		"uniques": [
+	    "Unbuildable",
+	    "Never appears as a Barbarian unit"
+		],
+  		"attackSound": "nonmetalhit"
+	},
+	
+	{
+		"name": "Holy A1",
+  		"unitType": "Sword",
+  		"movement": 2,
+  		"strength": 8,
+  		"cost": 40,
+  		"upgradesTo": "Spearman",
+  		"uniques": [
+	    "Unbuildable",
+	    "Never appears as a Barbarian unit"
+		],
+  		"attackSound": "metalhit"
+	},
+	
+	{
+		"name": "Holy F1",
+  		"unitType": "Mounted",
+  		"movement": 2,
+  		"strength": 8,
+  		"cost": 40,
+  		"upgradesTo": "Horseman",
+  		"uniques": [
+	    "Unbuildable",
+	    "Never appears as a Barbarian unit"
+		],
+  		"attackSound": "horse"
+	},
+	
 ]
