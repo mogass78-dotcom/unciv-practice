@@ -34,7 +34,7 @@
 	
 	{
 		"name": "Holy A2",
-  		"unitType": "Archer",
+  		"unitType": "Archery",
   		"movement": 2,
   		"strength": 5,
   		"rangedStrength": 7,
