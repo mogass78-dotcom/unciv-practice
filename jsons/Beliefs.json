@@ -1,7 +1,8 @@
 [
     {
-        "name": "elitisim",
+        "name": "Elitisim",
         "type": "Follower",
-        "uniques": ["May buy [Cathedral] buildings with [Faith] [[in puppet cities]]", "May buy [Mosque] buildings with [Faith] [in puppet cities]", "May buy [Pagoda] buildings with [Faith] [in puppet cities]"]
+        "uniques": ["May buy [Cathedral] buildings with [Faith] [[in puppet cities]]", "May buy [Mosque] buildings with [Faith] [in puppet cities]", "May buy [Pagoda] buildings with [Faith] [in puppet cities]"
+        , "[Faith] cost of purchasing [Cathedral] buildings [+50]%", "[Faith] cost of purchasing [Mosque] buildings [+50]%", "[Faith] cost of purchasing [Pagoda] buildings [+50]%"]
     },
 ]
