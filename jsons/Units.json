@@ -13,7 +13,7 @@
 		"obsoleteTech": "Chemistry",
 		"upgradesTo": "Cannon",
 		"uniques": ["Must set up to ranged attack" ,"No defensive terrain bonus"],
-		"promotions": ["[Fire Arrow] ability"],
+		"promotions": ["Great Generals I", "Quick Study"],
 		"attackSound": "throw"
 	},
 	{
