@@ -29,6 +29,7 @@
 	    "Unbuildable",
 	    "Never appears as a Barbarian unit"
 		],
+		"promotions": ["Morale"],
   		"attackSound": "throw"
 	},
 	
@@ -45,6 +46,7 @@
 	    "Unbuildable",
 	    "Never appears as a Barbarian unit"
 		],
+		"promotions": ["Morale"],
   		"attackSound": "arrow"
 	},
 	
@@ -61,6 +63,7 @@
 	    "Unbuildable",
 	    "Never appears as a Barbarian unit"
 		],
+		"promotions": ["Morale"],
   		"attackSound": "arrow"
 	},
 	
@@ -75,6 +78,7 @@
 	    "Unbuildable",
 	    "Never appears as a Barbarian unit"
 		],
+		"promotions": ["Morale"],
   		"attackSound": "nonmetalhit"
 	},
 	
@@ -89,6 +93,7 @@
 	    "Unbuildable",
 	    "Never appears as a Barbarian unit"
 		],
+		"promotions": ["Morale"],
   		"attackSound": "metalhit"
 	},
 	
@@ -103,6 +108,7 @@
 	    "Unbuildable",
 	    "Never appears as a Barbarian unit"
 		],
+		"promotions": ["Morale"],
   		"attackSound": "horse"
 	},
 	
