@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Fire Arrow",
+		"name": "신기전",
 		"unitType": "Siege",
 		"replaces": "Trebuchet",
 		"uniqueTo": "Korea0",
@@ -17,13 +17,13 @@
 		"attackSound": "throw"
 	},
 	{
-		"name": "Holy D2",
+		"name": "고대 공성병기",
   		"unitType": "Siege",
   		"movement": 2,
   		"strength": 5,
   		"rangedStrength": 7,
   		"range": 2,
-  		"cost": 40,
+  		"cost": 30,
   		"upgradesTo": "Catapult",
   		"uniques": [
 	    "Unbuildable",
@@ -34,13 +34,13 @@
 	},
 	
 	{
-		"name": "Holy A2",
+		"name": "고대 기마궁수",
   		"unitType": "Archery",
   		"movement": 2,
   		"strength": 5,
   		"rangedStrength": 7,
   		"range": 2,
-  		"cost": 40,
+  		"cost": 30,
   		"upgradesTo": "Chariot Archer",
   		"uniques": [
 	    "Unbuildable",
@@ -51,13 +51,13 @@
 	},
 	
 	{
-		"name": "Holy F2",
+		"name": "고대 궁병",
   		"unitType": "Archery",
   		"movement": 2,
   		"strength": 5,
   		"rangedStrength": 7,
   		"range": 2,
-  		"cost": 40,
+  		"cost": 30,
   		"upgradesTo": "Composite Bowman",
   		"uniques": [
 	    "Unbuildable",
@@ -68,11 +68,11 @@
 	},
 	
 	{
-		"name": "Holy D1",
+		"name": "고대 전사",
   		"unitType": "Sword",
   		"movement": 2,
   		"strength": 8,
-  		"cost": 40,
+  		"cost": 30,
   		"upgradesTo": "Swordsman",
   		"uniques": [
 	    "Unbuildable",
@@ -83,11 +83,11 @@
 	},
 	
 	{
-		"name": "Holy A1",
+		"name": "고대 창병",
   		"unitType": "Sword",
   		"movement": 2,
   		"strength": 8,
-  		"cost": 40,
+  		"cost": 30,
   		"upgradesTo": "Spearman",
   		"uniques": [
 	    "Unbuildable",
@@ -98,11 +98,11 @@
 	},
 	
 	{
-		"name": "Holy F1",
+		"name": "고대 기마병",
   		"unitType": "Mounted",
   		"movement": 2,
   		"strength": 8,
-  		"cost": 40,
+  		"cost": 30,
   		"upgradesTo": "Horseman",
   		"uniques": [
 	    "Unbuildable",
