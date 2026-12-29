@@ -6,27 +6,27 @@
         , "[Faith] cost of purchasing [Cathedral] buildings [+25]%", "[Faith] cost of purchasing [Mosque] buildings [+25]%", "[Faith] cost of purchasing [Pagoda] buildings [+25]%"]
     },
     {
-        "name": "Holy Attack",
+        "name": "Ancient Watcher",
         "type": "Follower",
         "uniques": [
-        "May buy [Holy A1] units with [Faith] for [2] times their normal Production cost",
-        "May buy [Holy A2] units with [Faith] for [2] times their normal Production cost"
+        "May buy [Ancient Spearman] units with [Faith] for [2] times their normal Production cost",
+        "May buy [Ancient Composite Bowman] units with [Faith] for [2] times their normal Production cost"
         ]
     },
     {
-        "name": "Holy Defense",
+        "name": "Ancient Guardian",
         "type": "Follower",
         "uniques": [
-        "May buy [Holy D1] units with [Faith] for [2] times their normal Production cost",
-        "May buy [Holy D2] units with [Faith] for [2] times their normal Production cost"
+        "May buy [Ancient Warrior] units with [Faith] for [2] times their normal Production cost",
+        "May buy [Ancient Catapult] units with [Faith] for [2] times their normal Production cost"
         ]
     },
         {
-        "name": "Holy Fast",
+        "name": "Ancient Marauder",
         "type": "Follower",
         "uniques": [
-        "May buy [Holy F1] units with [Faith] for [2] times their normal Production cost",
-        "May buy [Holy F2] units with [Faith] for [2] times their normal Production cost"
+        "May buy [Ancient Horseman] units with [Faith] for [2] times their normal Production cost",
+        "May buy [Ancient Chariot Archer] units with [Faith] for [2] times their normal Production cost"
         ]
     },
 ]
