@@ -9,24 +9,24 @@
         "name": "견습 감시자",
         "type": "Follower",
         "uniques": [
-        "May buy [고대 창병] units with [Faith] for [4] times their normal Production cost",
-        "May buy [고대 궁병] units with [Faith] for [4] times their normal Production cost"
+        "May buy [고대 창병] units with [Faith] for [2] times their normal Production cost",
+        "May buy [고대 궁병] units with [Faith] for [2] times their normal Production cost"
         ]
     },
     {
         "name": "견습 수호자",
         "type": "Follower",
         "uniques": [
-        "May buy [고대 전사] units with [Faith] for [4] times their normal Production cost",
-        "May buy [고대 공성병기] units with [Faith] for [4] times their normal Production cost"
+        "May buy [고대 전사] units with [Faith] for [2] times their normal Production cost",
+        "May buy [고대 공성병기] units with [Faith] for [2] times their normal Production cost"
         ]
     },
         {
         "name": "견습 약탈자",
         "type": "Follower",
         "uniques": [
-        "May buy [고대 기마병] units with [Faith] for [4] times their normal Production cost",
-        "May buy [고대 기마궁수] units with [Faith] for [4] times their normal Production cost"
+        "May buy [고대 기마병] units with [Faith] for [2] times their normal Production cost",
+        "May buy [고대 기마궁수] units with [Faith] for [2] times their normal Production cost"
         ]
     },
 ]
