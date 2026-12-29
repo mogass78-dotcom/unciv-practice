@@ -1,32 +1,32 @@
 [
     {
-        "name": "Elitisim",
+        "name": "선민의식",
         "type": "Follower",
         "uniques": ["May buy [Cathedral] buildings with [Faith] [in cities following this religion]", "May buy [Mosque] buildings with [Faith] [in cities following this religion]", "May buy [Pagoda] buildings with [Faith] [in cities following this religion]"
         , "[Faith] cost of purchasing [Cathedral] buildings [+25]%", "[Faith] cost of purchasing [Mosque] buildings [+25]%", "[Faith] cost of purchasing [Pagoda] buildings [+25]%"]
     },
     {
-        "name": "Ancient Watcher",
+        "name": "견습 감시자",
         "type": "Follower",
         "uniques": [
-        "May buy [Ancient Spearman] units with [Faith] for [2] times their normal Production cost",
-        "May buy [Ancient Composite Bowman] units with [Faith] for [2] times their normal Production cost"
+        "May buy [고대 창병] units with [Faith] for [2] times their normal Production cost",
+        "May buy [고대 궁병] units with [Faith] for [2] times their normal Production cost"
         ]
     },
     {
-        "name": "Ancient Guardian",
+        "name": "견습 수호자",
         "type": "Follower",
         "uniques": [
-        "May buy [Ancient Warrior] units with [Faith] for [2] times their normal Production cost",
-        "May buy [Ancient Catapult] units with [Faith] for [2] times their normal Production cost"
+        "May buy [고대 전사] units with [Faith] for [2] times their normal Production cost",
+        "May buy [고대 공성병기] units with [Faith] for [2] times their normal Production cost"
         ]
     },
         {
-        "name": "Ancient Marauder",
+        "name": "견습 약탈자",
         "type": "Follower",
         "uniques": [
-        "May buy [Ancient Horseman] units with [Faith] for [2] times their normal Production cost",
-        "May buy [Ancient Chariot Archer] units with [Faith] for [2] times their normal Production cost"
+        "May buy [고대 기마병] units with [Faith] for [2] times their normal Production cost",
+        "May buy [고대 기마궁수] units with [Faith] for [2] times their normal Production cost"
         ]
     },
 ]
