@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Monegi Farm",
+		"name": "모내기 농장",
 		"replaces": "Water Mill",
 		"uniqueTo": "고조선",
 		"food": 2,
