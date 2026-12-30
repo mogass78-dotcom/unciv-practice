@@ -2,7 +2,7 @@
 	{
 		"name": "Monegi Farm",
 		"replaces": "Water Mill",
-		"uniqueTo": "Korea0",
+		"uniqueTo": "고조선",
 		"food": 2,
 		"production": 1,
 		"uniques": ["[+2 Food] from [Lakes] tiles [in this city]", "Must be next to [Fresh water]"],
