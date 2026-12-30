@@ -3,7 +3,7 @@
 		"name": "신기전",
 		"unitType": "Siege",
 		"replaces": "Trebuchet",
-		"uniqueTo": "Korea0",
+		"uniqueTo": "고조선",
 		"range": 2,
 		"movement": 3,
 		"strength": 11,
