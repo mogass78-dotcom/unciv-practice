@@ -17,5 +17,6 @@
         "Removes removable features when built",
         "Will not be replaced by automated units",
         "Tile provides yield without assigned population"
+		]
 	},
 ]
