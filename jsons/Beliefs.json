@@ -29,4 +29,11 @@
         "May buy [고대 기마궁수] units with [Faith] for [3] times their normal Production cost"
         ]
     },
+    {
+        "name": "오버로드의 의지",
+        "type": "Founder",
+        "uniques": [
+            "[+1 Production] for each global city following this religion",
+        ]
+    },
 ]
