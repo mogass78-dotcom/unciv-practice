@@ -1,12 +1,13 @@
-{
+[
+    {
     "name": "Citadel",
     "terrainsCanBeBuiltOn": ["Land"],
     "food": 2,
     "production": 2,
     "gold": 2,
-    "science": 2,
-    "culture": 2,
-    "faith": 2,
+    "science": 1,
+    "culture": 1,
+    "faith": 1,
     "uniques": [
         "Great Improvement",
         "Gives a defensive bonus of [100]%",
@@ -16,5 +17,5 @@
         "Removes removable features when built",
         "Will not be replaced by automated units",
         "Tile provides yield without assigned population"
-    ]
-}
+    }
+]
