@@ -6,6 +6,7 @@
     "science": 2,
     "culture": 2,
     "faith": 2,
+	"Gold": 2,
     "uniques": [
         "Great Improvement",
         "Gives a defensive bonus of [100]%",
