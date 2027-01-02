@@ -22,7 +22,7 @@
 		"innerColor": [213,249,255],
 		"favoredReligion": "Confucianism",
 		"uniqueName": "치우의 발걸음",
-        "uniques": ["Free [Great General] appears <upon discovering [Calendar] technology>", "[+2 Food] from every specialist [in all cities]", "Receive a tech boost when scientific buildings/wonders are built in capital"],
+        "uniques": ["Free [Great General] appears <upon discovering [Calendar] technology>", "[+2 production] from every specialist [in all cities]", "Receive a tech boost when scientific buildings/wonders are built in capital"],
 		"cities": ["Seoul","Busan","Jeonju","Daegu","Pyongyang","Kaesong","Suwon","Gwangju","Gangneung","Hamhung","Wonju","Ulsan",
 			"Changwon","Andong","Gongju","Haeju","Cheongju","Mokpo","Dongducheon","Geoje","Suncheon","Jinju","Sangju",
 			"Rason","Gyeongju","Chungju","Sacheon","Gimje","Anju"],
