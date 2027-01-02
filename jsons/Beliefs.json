@@ -33,7 +33,7 @@
         "name": "만신전",
         "type": "Founder",
         "uniques": [
-            "[+2 Culture, -1 Faith] from every [5] global followers [in all cities]",
+            "[+1 Culture, +1 Gold, +1 Science, -1 Faith] from every [5] global followers [in all cities]",
         ]
     },
 ]
