@@ -6,7 +6,7 @@
         , "[Faith] cost of purchasing [Cathedral] buildings [+25]%", "[Faith] cost of purchasing [Mosque] buildings [+25]%", "[Faith] cost of purchasing [Pagoda] buildings [+25]%"]
     },
     {
-        "name": "견습 감시자",
+        "name": "감시자의 후예",
         "type": "Follower",
         "uniques": [
         "May buy [고대 창병] units with [Faith] for [3] times their normal Production cost",
@@ -14,7 +14,7 @@
         ]
     },
     {
-        "name": "견습 수호자",
+        "name": "수호자의 후예",
         "type": "Follower",
         "uniques": [
         "May buy [고대 전사] units with [Faith] for [3] times their normal Production cost",
@@ -22,7 +22,7 @@
         ]
     },
         {
-        "name": "견습 약탈자",
+        "name": "약탈자의 후예",
         "type": "Follower",
         "uniques": [
         "May buy [고대 기마병] units with [Faith] for [3] times their normal Production cost",
@@ -30,10 +30,10 @@
         ]
     },
     {
-        "name": "오버로드의 의지",
+        "name": "만신전",
         "type": "Founder",
         "uniques": [
-            "[+1 Production] for each global city following this religion",
+            "[+2 Culture, -1 Faith] from every [5] global followers [in all cities]",
         ]
     },
 ]
